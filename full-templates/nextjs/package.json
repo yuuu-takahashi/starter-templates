@@ -59,7 +59,7 @@
     "prettier": "^3.4.2",
     "ts-node": "^10.9.2",
     "typescript": "^5",
-    "vitest": "^3.0.5",
+    "vitest": "^4.1.0",
     "@dotenvx/dotenvx": "^1.0.0",
     "@vanilla-extract/next-plugin": "^2.4.14",
     "@vanilla-extract/vite-plugin": "^5.1.0",
